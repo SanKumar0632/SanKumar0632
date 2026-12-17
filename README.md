@@ -23,8 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SanKumar0632&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&hide=stars,issues&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=F59E0B&text_color=C9D1D9" alt="GitHub stats" height="165" />
-  <img src="https://streak-stats.demolab.com?user=SanKumar0632&hide_border=true&background=0D1117&ring=2DD4BF&fire=F59E0B&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" height="165" />
+  <img src="https://streak-stats.demolab.com?user=SanKumar0632&hide_border=true&background=0D1117&ring=2DD4BF&fire=F59E0B&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Contribution streak" />
 </p>
 
 ---
