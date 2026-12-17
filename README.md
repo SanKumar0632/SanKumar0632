@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SanKumar0632&hide_border=true&background=0D1117&ring=2DD4BF&fire=F59E0B&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=SanKumar0632&hide_border=true&background=0D1117&ring=2DD4BF&fire=F59E0B&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Contribution streak" />
 </p>
 
 ---
