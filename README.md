@@ -19,7 +19,6 @@
   <img src="assets/stat-2mplus-people-use-healo.svg" alt="2M+ people use Healo" />
   <img src="assets/stat-2247-commits-authored.svg" alt="2,247 commits authored" />
   <img src="assets/stat-29-repositories.svg" alt="29 repositories" />
-  <img src="assets/stat-7-languages.svg" alt="7 languages" />
 </p>
 
 <p align="center">
@@ -39,7 +38,7 @@ Some of what that has meant in practice:
 - **Three generations of one bot platform.** JavaScript on the Microsoft Bot Framework, then a full C# rebuild, then a migration onto Microsoft's current Agents SDK — which I have owned since late 2025.
 - **Messaging beyond the app.** A FastAPI service bridging Twilio WhatsApp to Direct Line conversations: webhook signature validation, async event processing, MongoDB-backed state, and media relay in both directions.
 - **The web client.** React and Express front-ends for Healo, carried from static pages through to a componentised SPA with a CI pipeline behind it.
-- **The supporting platform.** Moderation and distress-detection APIs, therapist matching, OAuth, centralised configuration, and Playwright-driven UI test automation.
+- **The supporting platform.** Moderation and distress-detection APIs, therapist matching, OAuth, and centralised configuration.
 - **On-premise deployment.** Standing the full stack up inside client-controlled private cloud environments, with the SSO, security review and data-residency work that comes with it.
 
 ---
